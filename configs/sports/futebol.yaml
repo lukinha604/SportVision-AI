@@ -1,0 +1,7 @@
+sport: football
+field_size_m:
+  length: 105.0
+  width: 68.0
+classes:
+  person: 0
+  ball: 32
